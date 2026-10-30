@@ -1,8 +1,8 @@
-[Adblock Plus 4.48.0]
+[Adblock Plus 4.49.0]
 
 ! Title: マイ フィルターリスト1
 ! 作成者：MOCO
-! 最終更新 2026/10/22 16:59
+! 最終更新 2026/10/30 20:48
 
 !ここから追加
 ##.comment-area
@@ -200,8 +200,8 @@ note.com##.flex.flex-wrap.gap-2
 note.com##.font-bold.text-sm.text-text-primary.mb-4
 note.com##.px-4.pt-4.md\:px-0
 note.com##.grid.grid-cols-1.gap-6.lg\:gap-14
-note.com##.flex.items-center.gap-4.sm\:gap-8
 note.com##.mt-4.flex.justify-center
+note.com##.my-6.sm\:my-8.print\:hidden
 oricon.co.jp##.block-sub.block-sub-news
 orteil.dashnet.org#@##comments
 paypal.com##.card-xs.css-wmi712-card_base-sizeXsLong-clickable-elevation_level1
