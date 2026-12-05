@@ -1,8 +1,8 @@
-[Adblock Plus 4.53.0]
+[Adblock Plus 4.54.0]
 
 ! Title: マイ フィルターリスト1
 ! 作成者：MOCO
-! 最終更新 2026/11/25 23:07
+! 最終更新 2026/12/05 19:16
 
 !ここから追加
 ##.comment-area
@@ -151,6 +151,7 @@ japanese.joins.com###JCOMMENT
 jiji.com###comment
 jiji.com##.comment
 jpstore.dwango.jp##.customer-withdraw-page-button-container
+jump.5ch.io##.post-item-box
 kadokawa.co.jp###book-meter
 kakolog.jp##.side
 kokebutaikiru.com###recent-comments-2
