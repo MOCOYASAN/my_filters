@@ -1,8 +1,8 @@
-[Adblock Plus 4.52.0]
+[Adblock Plus 4.56.0]
 
 ! Title: blacklist SNS
 ! 作成者：MOCO
-! 最終更新 2026/11/18 22:47
+! 最終更新 2026/12/17 23:20
 
 !blacklist togetter
 togetter.com##.css-1l9tjqg.ehpyaz5:has-text(/ando85996775/)
@@ -27,6 +27,9 @@ togetter.com##.css-1l9tjqg.ehpyaz5:has-text(/spmomijiman10/)
 togetter.com##.css-1l9tjqg.ehpyaz5:has-text(/ika53689/)
 togetter.com##.css-1l9tjqg.ehpyaz5:has-text(/failed_konkatsu/)
 togetter.com##.css-1l9tjqg.ehpyaz5:has-text(/air_bombs/)
+togetter.com##.css-1l9tjqg.ehpyaz5:has-text(/tatahashi2023/)
+togetter.com##.css-1l9tjqg.ehpyaz5:has-text(/hinogegyo30856/)
+togetter.com##.css-1l9tjqg.ehpyaz5:has-text(/Rokkan_unknown/)
 
 !blacklist pixiv
 www.pixiv.net##.sc-fab8f26d-5.bcMvPT:has-text(/Johnxina334/)
