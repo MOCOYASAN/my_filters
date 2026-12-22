@@ -2,7 +2,7 @@
 
 ! Title: マイ フィルターリスト1
 ! 作成者：MOCO
-! 最終更新 2026/12/22 11:30
+! 最終更新 2026/12/22 20:23
 
 !ここから追加
 ##.comment-area
@@ -31,14 +31,8 @@
 ##.pcommentform
 ###hatena-bookmark-container.hatena-bookmark-container
 ||221b.jp/icon/amazon-retu-announce-598-n.gif
-5ch.net##.adBanner
-5ch.net##.post-item-box
-5ch.net##IMG
-5ch.net##INS
-5ch.net###overleft
-5ch.net###overright
-5ch.net###rocketbtn
-5ch.net###rocketbtnflt
+5ch.io###thread-footer
+5ch.io###thread-headline
 ac-illust.com##.bg-light
 ac-illust.com##.bg-e6e6e6
 account.adobe.com##.manage-plan-action-item
