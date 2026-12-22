@@ -2,7 +2,7 @@
 
 ! Title: マイ フィルターリスト1
 ! 作成者：MOCO
-! 最終更新 2026/12/17 23:21
+! 最終更新 2026/12/22 11:30
 
 !ここから追加
 ##.comment-area
@@ -227,7 +227,7 @@ posfie.com##.right
 posfie.com##.info_status_box
 posfie.com##.recommend_posts_box.related_posts_box
 posfie.com##.user_show_posts_box
-posfie.com##.entry_tags.tag_box
+posfie.com##.tag_box
 qiita.com##.css-19lfbe3
 qiita.com##.css-mifb2i
 qjweb.jp##.l-aside.l-aside--sticky
@@ -263,7 +263,7 @@ togetter.com##.right
 togetter.com##.info_status_box
 togetter.com##.recommend_posts_box.related_posts_box
 togetter.com##.topics_box
-togetter.com##.entry_tags.tag_box
+togetter.com##.tag_box
 tower.jp###CustomerVoiceDetail
 tsumanne.net###index
 tv-asahi.co.jp###news-info
