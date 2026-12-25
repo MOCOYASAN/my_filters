@@ -1,8 +1,8 @@
-[Adblock Plus 4.56.0]
+[Adblock Plus 4.56.1]
 
 ! Title: マイ フィルターリスト1
 ! 作成者：MOCO
-! 最終更新 2026/12/22 20:23
+! 最終更新 2026/12/25 17:20
 
 !ここから追加
 ##.comment-area
@@ -260,6 +260,7 @@ togetter.com##.topics_box
 togetter.com##.tag_box
 tower.jp###CustomerVoiceDetail
 tsumanne.net###index
+tsumanne.net##.atid
 tv-asahi.co.jp###news-info
 tv-asahi.co.jp##.section-houdou-column
 tv-tokyo.co.jp##.tbcms_recent-post
